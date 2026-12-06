@@ -1,0 +1,100 @@
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 170px 40px 80px 40px;
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  color: #F8FAFC;
+  box-sizing: border-box;
+}
+
+.contact-section {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.contact-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.contact-group {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.contact-group h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.5rem;
+  color: #666666;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-list li {
+  margin-bottom: 0.75rem;
+}
+
+.contact-list li:last-child {
+  margin-bottom: 0;
+}
+
+.contact-list a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: #333333;
+  font-weight: 500;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-list a:hover {
+  background-color: #f5f7fa;
+  transform: translateX(4px);
+}
+
+/* Base Icon Styling */
+.contact-list i {
+  font-size: 1.3rem;
+  width: 24px;
+  text-align: center;
+  transition: color 0.2s ease;
+}
+
+.fa-envelope, .fa-google { color: #ea4335; }
+.fa-shield-halved { color: #6d4aff; }
+.fa-facebook { color: #1877f2; }
+.fa-instagram { color: #e4405f; }
+.fa-discord { color: #5865f2; }
+.fa-x-twitter { color: #000000; }
+.fa-reddit { color: #ff4500; }
+.fa-whatsapp { color: #25d366; }
+.fa-facebook-messenger { color: #0084ff; }
+.fa-youtube { color: #ff0000; }
+.fa-linkedin { color: #0a66c2; }
+.fa-github { color: #181717; }
+
+
+footer {
+  margin-top: 60px;
+}
