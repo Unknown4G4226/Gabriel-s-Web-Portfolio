@@ -51,3 +51,16 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+  // 4. Mobile navigation toggle
+  const navToggle = document.querySelector(".nav-toggle");
+  const hdrNav = document.querySelector(".hdrnav");
+
+  if (navToggle && hdrNav) {
+    navToggle.addEventListener("click", () => {
+      const isOpen = hdrNav.classList.toggle("is-open");
+      navToggle.setAttribute("aria-expanded", isOpen);
+      navToggle.textContent = isOpen ? "✕" : "☰";
+    });
+  }
+

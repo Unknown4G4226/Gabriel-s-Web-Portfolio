@@ -1,14 +1,4 @@
-main {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 170px 40px 80px 40px;
-  font-family: Verdana, Arial, Helvetica, sans-serif;
-  color: #F8FAFC;
-  box-sizing: border-box;
-}
-
 .info-intro {
-  margin-top: 25px;
   font-size: 25px;
   font-weight: bold;
   text-align: center;
@@ -228,18 +218,6 @@ main {
   padding: 7px 14px;
 }
 
-.birthplace-card,
-.class-info,
-.info-card {
-  flex: 1 1 400px;
-  background-color: #1E293B;
-  padding: 32px;
-  box-sizing: border-box;
-  border-radius: 12px;
-  border: 1px solid #334155;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
-}
-
 .personality-container {
   display: flex;
   justify-content: center;
@@ -259,8 +237,4 @@ main {
 
 .personality-type .badge {
   margin-top: 0;
-}
-
-footer {
-  margin-top: 60px;
 }

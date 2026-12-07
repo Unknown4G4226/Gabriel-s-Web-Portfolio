@@ -1,15 +1,7 @@
-main {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 170px 40px 80px 40px;
-  font-family: Verdana, Arial, Helvetica, sans-serif;
-  color: #F8FAFC;
-  box-sizing: border-box;
-}
-
 .contact-section {
+  width: 100%;
   max-width: 1000px;
-  margin: 2rem auto;
+  margin: 0 auto;
   padding: 0 1.5rem;
 }
 
@@ -68,8 +60,11 @@ main {
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-.contact-list a:hover {
+.contact-list a:hover,
+.contact-list a:focus {
   background-color: #f5f7fa;
+  color: #111827;
+  outline: none;
   transform: translateX(4px);
 }
 
@@ -93,8 +88,3 @@ main {
 .fa-youtube { color: #ff0000; }
 .fa-linkedin { color: #0a66c2; }
 .fa-github { color: #181717; }
-
-
-footer {
-  margin-top: 60px;
-}
