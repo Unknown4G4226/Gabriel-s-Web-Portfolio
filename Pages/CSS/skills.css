@@ -1,27 +1,25 @@
-.skills-hdr {
+.skills-hdr,
+.achievements-hdr {
   text-align: center;
   font-size: 30px;
+  margin-top: 32px;
   margin-bottom: 20px;
-  margin-top: 20px;
 }
 
-.technical-skills {
-  padding: 40px 20px;
+.technical-skills,
+.technical-skills-section {
+  padding: 24px 20px;
   text-align: center;
 }
 
-.skills-container-1 {
-  max-width: 900px;
+.skills-container {
+  max-width: 960px;
   margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
-  font-size: 20px;
 }
 
-.skills-container h3,
-.skills-container-1 h3 {
+.skills-container h3 {
+  text-align: center;
+  margin-top: 16px;
   margin-bottom: 24px;
   font-size: 1.5rem;
 }
@@ -38,12 +36,14 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 140px;
-  padding: 20px 15px;
+  width: 150px;
+  min-height: 155px;
+  padding: 20px 14px;
   border: 1px solid #e0e0e0;
   border-radius: 10px;
   background-color: #ffffff;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
 }
 
 .skills-box img {
@@ -57,15 +57,23 @@
   font-weight: 600;
   font-size: 1rem;
   margin-bottom: 4px;
-  color: #666666;
+  color: #1e293b;
+  text-align: center;
 }
 
 .skill-level {
   font-size: 0.85rem;
-  color: #666666;
+  color: #64748b;
+  text-align: center;
 }
 
-.qualifications-container {
+.qualifications-section,
+.achievements-section {
+  padding: 16px 20px 32px;
+}
+
+.qualifications-container,
+.achievements-card {
   display: flex;
   align-items: center;
   gap: 24px;
@@ -78,9 +86,11 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
 }
 
-.qualifications-container:hover {
+.qualifications-container:hover,
+.achievements-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
 }
@@ -96,6 +106,7 @@
   border-radius: 10px;
   padding: 12px;
   border: 1px solid #f1f5f9;
+  box-sizing: border-box;
 }
 
 .certification-img img {
@@ -105,13 +116,33 @@
   display: block;
 }
 
-.certification-des {
+.achievements-container {
+  flex-shrink: 0;
+  width: 210px;
+  height: 150px;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: #f8fafc;
+  border: 1px solid #f1f5f9;
+}
+
+.achievements-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.certification-des,
+.achievements-des {
   flex: 1;
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
-.cert-badge {
+.cert-badge,
+.ach-badge {
   align-self: flex-start;
   font-size: 0.75rem;
   font-weight: 600;
@@ -124,31 +155,39 @@
   margin-bottom: 8px;
 }
 
-.cert-title {
+.cert-title,
+.ach-title {
   margin: 0 0 4px 0;
   font-size: 1.25rem;
   font-weight: 700;
   color: #0f172a;
 }
 
-.cert-issuer {
+.cert-issuer,
+.ach-event {
   margin: 0 0 10px 0;
   font-size: 0.9rem;
   font-weight: 500;
   color: #64748b;
 }
 
-.cert-summary {
-  margin: 0 0 16px 0;
+.cert-summary,
+.ach-summary {
+  margin: 0 0 12px 0;
   font-size: 0.95rem;
   line-height: 1.5;
   color: #334155;
+}
+
+.ach-summary {
+  margin-bottom: 0;
 }
 
 .cert-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   padding-top: 12px;
   border-top: 1px solid #f1f5f9;
   font-size: 0.85rem;
