@@ -64,3 +64,24 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+//Dynamic Age Calculation
+function updateAge(birthDateString){
+  const today = new Date();
+  const birtDate = new Date(birthDateString);
+
+  let age = today.getFullYear() - birtDate.getFullYear();
+  const monthDiff = today.getMonth() - birtDate.getMonth();
+
+  if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birtDate.getDate())) {
+    age--;
+  }
+
+  const ageElement = document.getElementById("my-age-birth");
+  if (ageElement) {
+    ageElement.textContent = age;
+  }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  updateAge("2006-04-22"); 
+});
