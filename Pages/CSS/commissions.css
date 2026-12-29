@@ -1,0 +1,40 @@
+/* Commissions page — restrained styling that follows the portfolio theme. */
+.commission-main { max-width: 1180px; padding-top: 52px; }
+.commission-hero { max-width: 760px; margin: 0 auto 54px; }
+.eyebrow, .section-heading > span, .quote-kicker { color: #22D3EE; font-size: .72rem; font-weight: 700; letter-spacing: .14em; }
+.commission-hero h2 { margin: 10px 0 14px; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.15; }
+.hero-copy { color: #CBD5E1; line-height: 1.75; }
+.pricing-note { max-width: 690px; margin-top: 22px; padding: 13px 16px; color: #CBD5E1; background: transparent; border: 1px solid #334155; border-radius: 5px; line-height: 1.6; }
+.note-mark { margin-right: 8px; color: #22D3EE; }
+.pricing-note strong { color: #F8FAFC; }
+.rate-section { margin: 0 0 48px; }
+.section-heading { margin-bottom: 18px; }
+.section-heading h3 { margin: 7px 0; font-size: clamp(1.25rem, 2.5vw, 1.65rem); }
+.section-heading p { color: #94A3B8; line-height: 1.6; }
+.language-note { margin: -5px 0 17px; color: #94A3B8; font-size: .88rem; line-height: 1.65; }
+.rate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; border-top: 1px solid #263449; }
+.rate-card { min-width: 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 17px 0; background: transparent; border: 0; border-bottom: 1px solid #263449; border-radius: 0; }
+.rate-card:hover { background: transparent; transform: none; }
+.rate-card h4 { margin-bottom: 5px; color: #F8FAFC; font-size: .96rem; font-weight: 600; }
+.rate-card p { color: #94A3B8; font-size: .84rem; line-height: 1.55; }
+.rate-card > strong { flex-shrink: 0; color: #22D3EE; font-size: .96rem; white-space: nowrap; }
+.quote-panel { display: flex; justify-content: space-between; align-items: center; gap: 22px; margin: 5px 0 52px; padding: 22px 0; background: transparent; border: 0; border-top: 1px solid #334155; border-bottom: 1px solid #334155; border-radius: 0; }
+.quote-panel h3 { margin: 7px 0; font-size: 1.25rem; }
+.quote-panel p { max-width: 760px; color: #CBD5E1; font-size: .9rem; line-height: 1.7; }
+.quote-tag { flex-shrink: 0; color: #22D3EE; border: 1px solid #334155; border-radius: 3px; padding: 7px 10px; font-size: .8rem; }
+.commission-rules { margin-bottom: 52px; }
+.rules-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; border-top: 1px solid #263449; }
+.rule-card { padding: 18px 0; background: transparent; border: 0; border-bottom: 1px solid #263449; border-radius: 0; }
+.rule-number { display: inline-block; margin-bottom: 10px; color: #22D3EE; font-size: .74rem; font-weight: 700; letter-spacing: .08em; }
+.rule-card h4 { margin-bottom: 7px; font-size: .94rem; font-weight: 600; }
+.rule-card p { color: #94A3B8; font-size: .84rem; line-height: 1.65; }
+.fine-print { margin-top: 15px; color: #64748B; font-size: .8rem; line-height: 1.65; }
+.commission-cta { padding: 38px 20px; text-align: center; border-top: 1px solid #334155; }
+.commission-cta h2 { margin: 9px 0; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.commission-cta p:not(.eyebrow) { max-width: 600px; margin: 0 auto; color: #94A3B8; line-height: 1.7; }
+.contact-button { display: inline-flex; align-items: center; gap: 14px; margin-top: 20px; padding: 10px 17px; color: #090D16; background: #22D3EE; border: 1px solid #22D3EE; border-radius: 3px; font-weight: 700; transition: background .2s, color .2s; }
+.contact-button:hover, .contact-button:focus { color: #22D3EE; background: transparent; outline: none; }
+.hdrnav a.active { color: #22D3EE; outline: none; }
+@media (max-width: 800px) { .rules-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .commission-main { padding: 38px 22px; } .commission-hero { margin-bottom: 42px; } .rate-grid, .rules-grid { grid-template-columns: 1fr; } .rate-card { padding: 15px 0; } .quote-panel { align-items: flex-start; flex-direction: column; margin-bottom: 42px; } .commission-cta { padding: 34px 8px; } }
+@media (prefers-reduced-motion: reduce) { .contact-button { transition: none; } }
